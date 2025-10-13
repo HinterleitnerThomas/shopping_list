@@ -1,1 +1,4 @@
 Shopping List
+- Apples
+- Bread
+- Milk
