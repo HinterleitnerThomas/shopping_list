@@ -2,3 +2,11 @@ Shopping List
 - Apples
 - Milk
 - Energy drinks
+- Rice
+- Tacos
+
+Party items:
+- Party hats
+- Cups
+- Soda
+- Chips
