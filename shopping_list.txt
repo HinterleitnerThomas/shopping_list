@@ -4,3 +4,9 @@ Shopping List
 - Energy drinks
 - Rice
 - Tacos
+
+Party items:
+- Party hats
+- Cups
+- Soda
+- Chips
