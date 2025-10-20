@@ -2,3 +2,5 @@ Shopping List
 - Apples
 - Milk
 - Energy drinks
+- Rice
+- Tacos
